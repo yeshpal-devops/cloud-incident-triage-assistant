@@ -1,7 +1,10 @@
 # Incident Triage Assistant — Forward Deployed Engineering Lab
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Incident Triage Assistant — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/cloud-incident-triage-assistant)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 A local-first, full-stack reference application for an IT operations team. It receives an incident description, retrieves curated runbook evidence, presents non-destructive diagnostic suggestions and records a human review decision in SQLite. It can optionally request a **draft** summary from the OpenAI Responses API; it never executes infrastructure changes. All bundled runbooks, scenarios and examples are synthetic.
 
@@ -82,6 +85,8 @@ Reference: [OpenAI Responses API](https://developers.openai.com/api/reference/re
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `app.py`
 - `runbooks.json`
 - `tests/test_triage.py`
